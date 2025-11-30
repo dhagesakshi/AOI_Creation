@@ -1,7 +1,7 @@
 🌍 AOI Creation
 <p align="center"> <img src="https://img.shields.io/badge/React-18.2.0-61DAFB?style=for-the-badge&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Vite-5.4.10-646CFF?style=for-the-badge&logo=vite&logoColor=yellow" /> <img src="https://img.shields.io/badge/Leaflet-1.9.4-199900?style=for-the-badge&logo=leaflet&logoColor=white" /> <img src="https://img.shields.io/badge/Playwright-tested-2EAD33?style=for-the-badge&logo=playwright" /> </p> <p align="center"> <img src="https://img.shields.io/badge/Status-Active-success?style=flat-square" /> <img src="https://img.shields.io/badge/Made%20for-Flowbit-orange?style=flat-square" /> </p>
 🎥 Demo Preview (GIF Placeholder)
-<p align="center"> <img src="https://github.com/choudharyrawat/AOI-creation/assets/demo.gif" width="800" /> </p>
+<p align="center"> <img src="https://github.com/dhagesakshi/AOI_creation/assets/demo.gif" width="800" /> </p>
 📦 Project Overview
 This project is a single‑page AOI (Area of Interest) creation tool built using React, TypeScript, Vite, Leaflet, and Leaflet‑Geoman.
 It lets users:
